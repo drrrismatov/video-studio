@@ -1,0 +1,273 @@
+{
+ "title": "Bolangiz shamollab qoldimi?",
+ "format": "9:16",
+ "fps": 30,
+ "theme": "documentary",
+ "accent": "#f2d18b",
+ "music": {
+  "mood": "piano",
+  "key": "D",
+  "bpm": 66,
+  "volume": 0.35,
+  "duck": 0.25
+ },
+ "subtitles": false,
+ "whoosh": false,
+ "grade": {
+  "grain": 2,
+  "vignette": true,
+  "contrast": 1.05,
+  "saturation": 1.05
+ },
+ "transition_duration": 0.35,
+ "scenes": [
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 48.57,
+   "out": 52.0,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.28,
+    "x": 1.0,
+    "y": 0.25
+   },
+   "transition": "none",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "statement",
+    "data": {
+     "text": "Bolangiz *shamollab* qoldimi?",
+     "size": 6.6,
+     "style": "blur",
+     "pos": "bottom",
+     "shadow": true,
+     "delay": 0.05,
+     "stagger": 0.08
+    }
+   },
+   "visual_note": "ХУК: «Ребёнок простыл?»"
+  },
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 52.0,
+   "out": 57.92,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "transition": "cut",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "lower",
+    "data": {
+     "title": "Ruslan Ismatov",
+     "caption": "Pediatr shifokor · Fargʻona",
+     "plain": true,
+     "at": 0.3,
+     "hold": 4.5
+    }
+   },
+   "visual_note": "Плашка: имя, специальность"
+  },
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 57.92,
+   "out": 62.3,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.28,
+    "x": 1.0,
+    "y": 0.25
+   },
+   "transition": "cut",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "statement",
+    "data": {
+     "text": "Virusni oʻldiradigan *dori yoʻq*",
+     "size": 5.4,
+     "style": "rise",
+     "pos": "bottom",
+     "shadow": true,
+     "delay": 0.25,
+     "stagger": 0.06
+    }
+   },
+   "visual_note": "Вируса убивающего лекарства нет"
+  },
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 62.3,
+   "out": 73.91,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "transition": "cut",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "statement",
+    "data": {
+     "text": "Koʻp *suyuqlik* va burunni *tozalash*",
+     "size": 5.4,
+     "style": "rise",
+     "pos": "bottom",
+     "shadow": true,
+     "delay": 0.25,
+     "stagger": 0.06
+    }
+   },
+   "visual_note": "Питьё + чистка носа"
+  },
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 97.04,
+   "out": 105.26,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.28,
+    "x": 1.0,
+    "y": 0.25
+   },
+   "transition": "fadeblack",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "statement",
+    "data": {
+     "text": "Xona harorati *18–22°C*",
+     "size": 5.4,
+     "style": "rise",
+     "pos": "bottom",
+     "shadow": true,
+     "delay": 0.25,
+     "stagger": 0.06
+    }
+   },
+   "visual_note": "Температура в комнате"
+  },
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 121.55,
+   "out": 126.99,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "transition": "cut",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "statement",
+    "data": {
+     "text": "Havo *nam* boʻlsin",
+     "size": 5.4,
+     "style": "rise",
+     "pos": "bottom",
+     "shadow": true,
+     "delay": 0.25,
+     "stagger": 0.06
+    }
+   },
+   "visual_note": "Влажный воздух"
+  },
+  {
+   "template": "footage",
+   "src": "inbox:IMG_1207.mov",
+   "in": 161.25,
+   "out": 168.13,
+   "audio": true,
+   "look": "warm",
+   "zoom": 1.03,
+   "frame": {
+    "zoom": 1.28,
+    "x": 1.0,
+    "y": 0.25
+   },
+   "transition": "cut",
+   "energy": 0.3,
+   "min_duration": 0.5,
+   "subs": false,
+   "captions": [],
+   "whoosh": false,
+   "overlay": {
+    "template": "statement",
+    "data": {
+     "text": "Burunga *tuzli eritma* tomizing",
+     "size": 5.4,
+     "style": "rise",
+     "pos": "bottom",
+     "shadow": true,
+     "delay": 0.25,
+     "stagger": 0.06
+    }
+   },
+   "visual_note": "Солевой раствор в нос"
+  },
+  {
+   "template": "lines",
+   "transition": "fadeblack",
+   "energy": 0.45,
+   "duration": 4.5,
+   "subs": false,
+   "visual_note": "Финал: сохранить и поделиться",
+   "data": {
+    "lines": [
+     "*Saqlab* qoʻying",
+     "va bolali doʻstlaringizga *ulashing*",
+     "Ruslan Ismatov · pediatr shifokor"
+    ],
+    "stack": true,
+    "size": 5.0,
+    "lead": 0.3,
+    "tail": 0.8
+   }
+  }
+ ]
+}

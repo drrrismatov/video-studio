@@ -353,6 +353,10 @@ class Project:
                 sw, sh = sh, sw
             fit = "blur" if (sw >= sh) != (W >= H) else "cover"
         push = f"scale=w='trunc({W}*(1+({z}-1)*t/{D})/2)*2':h=-2:eval=frame,crop={W}:{H}"
+        if sc.get("frame"):  # virtual second camera: tighter crop placed where the face is
+            fr = sc["frame"]; zz = fr.get("zoom", 1.4)
+            push = (f"scale={int(W * zz) // 2 * 2}:{int(H * zz) // 2 * 2},crop={W}:{H}:(iw-{W})*{fr.get('x', 0.5)}:(ih-{H})*{fr.get('y', 0.3)},"
+                    f"scale=w='trunc({W}*(1+({z}-1)*t/{D})/2)*2':h=-2:eval=frame,crop={W}:{H}")
         if fit == "blur":  # whole frame visible (faces never cropped), blurred fill behind
             vf = (f"fps={self.fps},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                   f"boxblur=40:2,eq=brightness=-0.08[bg];[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
